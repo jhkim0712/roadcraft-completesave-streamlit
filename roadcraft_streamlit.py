@@ -20,7 +20,11 @@ ALL_LEVELS_LIST = [
     "rb_map_05_dam_break",
     "rb_map_06_sinkholes",
     "rb_map_09_sand_storm",
-    "rb_map_10_geothermal"
+    "rb_map_10_geothermal",
+    "rb_map_11_spring_renewal",
+    "rb_map_12_autumn_finds",
+    "rb_map_13_summer_drought",
+    "rb_map_14_sandy_delta"    
 ]
 
 # List of all trucks to unlock
