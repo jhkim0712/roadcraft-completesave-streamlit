@@ -235,15 +235,6 @@ with st.sidebar:
     st.markdown("---")
     st.markdown("The source code for this app is available on [github](https://github.com/cgpavlakos/roadcraft-completesave-streamlit) if you prefer to run locally.")
     st.markdown("---") # Add a horizontal rule for visual separation
-    st.markdown("If you find this useful, consider a small donation to my beer fund!")
-    st.markdown(
-        '<a href="https://coindrop.to/cgpavlakos" target="_blank">'
-        '<img src="https://coindrop.to/embed-button.png" '
-        'style="border-radius: 10px; height: 57px !important; width: 229px !important;" '
-        'alt="Coindrop.to me">'
-        '</a>',
-        unsafe_allow_html=True
-    )
     st.markdown("---")
     st.markdown("Thanks to NakedDevA for his [Roadcraft completesave editor](https://github.com/NakedDevA/roadcraft-completesave) which this is forked from.")
 
